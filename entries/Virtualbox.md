@@ -1,0 +1,1 @@
+Virtual box is the same as Docker but  docker uses the host kernel , It  can also be used to host different operating systems

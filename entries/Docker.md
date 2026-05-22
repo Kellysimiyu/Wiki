@@ -1,0 +1,1 @@
+Docker is like a virtual matchine where you can run more than os
